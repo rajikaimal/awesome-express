@@ -113,6 +113,7 @@ Curated list of express.js resources
 - [Helmet.js](https://github.com/helmetjs/helmet) - help secure Express apps with various HTTP headers
 - [protect](https://github.com/RisingStack/protect) - Out-of-box, proactive protection for common security problems, like SQL injection attacks, XSS attacks, brute force, etc
 - [express-sslify](https://github.com/florianheinemann/express-sslify) - Automatically redirects to an HTTPS address
+- [XDefend](https://github.com/xtarwall/xdefend) - In-app request guard that logs or blocks common attack requests, observe mode by default.
 
 ## Addons
 
