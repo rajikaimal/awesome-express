@@ -113,6 +113,7 @@ Curated list of express.js resources
 - [Helmet.js](https://github.com/helmetjs/helmet) - help secure Express apps with various HTTP headers
 - [protect](https://github.com/RisingStack/protect) - Out-of-box, proactive protection for common security problems, like SQL injection attacks, XSS attacks, brute force, etc
 - [express-sslify](https://github.com/florianheinemann/express-sslify) - Automatically redirects to an HTTPS address
+- [waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac) - Zero-dependency Meta WhatsApp Cloud API X-Hub-Signature-256 constant-time raw-body HMAC verifier.
 
 ## Addons
 
